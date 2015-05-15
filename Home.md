@@ -1,1 +1,1 @@
-Welcome to the rg-ux-patterns wiki!
+Welcome to the rg-ux-patterns wiki! Below you will be able to find all the patterns that currently exist or you can search for one using the pages sidebar. If you want to create a new pattern please look at the [pattern template](https://github.com/headloose/rg-ux-patterns/wiki/Pattern-Template) before starting.
